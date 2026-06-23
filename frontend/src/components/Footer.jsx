@@ -2,9 +2,13 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div className='bg-gray-900 w-full p-4'>
-      <p className='text-white font-2xl text-center font-semibold text-gray-500'>Copyright © 2025 Azhan @ Shortner</p>
-    </div>
+    <footer className='bg-gray-950 w-full p-6 border-t border-white/5'>
+      <div className="max-w-screen-xl mx-auto flex flex-col items-center justify-center">
+        <p className='text-gray-500 text-sm font-medium tracking-wide'>
+          Copyright © {new Date().getFullYear()} Azhan @ Shortner
+        </p>
+      </div>
+    </footer>
   )
 }
 

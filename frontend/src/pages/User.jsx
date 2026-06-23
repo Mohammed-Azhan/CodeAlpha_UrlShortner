@@ -6,7 +6,7 @@ const User = () => {
     const { key } = useParams();
     useEffect(() => {
        const returnOriginal = async () => {
-           const response = await axios.post("https://urlshortner-backend-ono5.onrender.com/returnOriginal" ,{url : key});
+           const response = await axios.post(`${import.meta.env.VITE_BACKEND_URL}/returnOriginal` ,{url : key});
            console.log(response.data)
            if(response.data.status){
             return window.location.href = response.data.url;
