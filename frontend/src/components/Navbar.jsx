@@ -1,14 +1,14 @@
 import React from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faCompass } from '@fortawesome/free-solid-svg-icons';
+import { faLink } from '@fortawesome/free-solid-svg-icons';
 
 const Navbar = () => {
   return (
     <nav className="fixed w-full z-20 top-0 start-0 glass-panel border-b border-white/10 transition-all duration-300">
       <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
         <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse group">
-          <div className="bg-gradient-to-tr from-purple-600 to-blue-500 p-2 rounded-lg group-hover:scale-105 transition-transform">
-            <FontAwesomeIcon className="text-white text-xl" icon={faCompass} />
+          <div className="bg-gradient-to-tr from-purple-600 to-blue-500 p-2 rounded-lg shadow-lg shadow-purple-500/30 group-hover:scale-105 transition-transform">
+            <FontAwesomeIcon className="text-white text-xl" icon={faLink} />
           </div>
           <span className="self-center text-2xl font-bold whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400">
             Shortner
